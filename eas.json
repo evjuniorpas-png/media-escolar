@@ -9,12 +9,18 @@
       "android": {
         "buildType": "apk",
         "image": "latest"
+      },
+      "env": {
+        "EXPO_PUBLIC_ADS_TEST": "1"
       }
     },
     "production": {
       "android": {
         "buildType": "app-bundle",
         "image": "latest"
+      },
+      "env": {
+        "EXPO_PUBLIC_ADS_TEST": "0"
       }
     }
   },
