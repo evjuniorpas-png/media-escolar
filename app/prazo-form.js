@@ -96,7 +96,7 @@ export default function PrazoForm() {
   };
 
   return (
-    <Screen>
+    <Screen safeBottom>
       <Stack.Screen options={{ title: existing ? 'Editar prazo' : 'Novo prazo' }} />
       <Card>
         <Input

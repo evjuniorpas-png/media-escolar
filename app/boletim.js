@@ -95,14 +95,14 @@ export default function BoletimScreen() {
 
   if (data.subjects.length === 0) {
     return (
-      <Screen>
+      <Screen safeBottom>
         <Empty icon="document-text-outline" title="Boletim vazio" text="Adicione matérias e notas para gerar o seu boletim do ano." />
       </Screen>
     );
   }
 
   return (
-    <Screen>
+    <Screen safeBottom>
       <Input label="Seu nome no boletim (opcional)" value={name} onChangeText={setName} maxLength={40} placeholder="Ex.: Ana — 8º ano B" />
       <View ref={ref} collapsable={false} style={{ backgroundColor: t.bg, padding: 8, borderRadius: 20 }}>
         <BoletimCard data={data} studentName={name.trim()} />

@@ -3,7 +3,7 @@
     "name": "Média Escolar: Calcular Notas",
     "slug": "media-escolar",
     "owner": "junin123s-team",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "scheme": "mediaescolar",
@@ -19,7 +19,7 @@
     },
     "android": {
       "package": "com.mediaescolar.app",
-      "versionCode": 3,
+      "versionCode": 4,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#5B4BDB"

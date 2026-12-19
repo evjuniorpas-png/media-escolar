@@ -1,6 +1,7 @@
 import React from 'react';
 import { Tabs } from 'expo-router';
 import { Ionicons } from '@expo/vector-icons';
+import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { useTheme } from '../../lib/theme';
 
 const TABS = [
@@ -13,6 +14,10 @@ const TABS = [
 
 export default function TabsLayout() {
   const t = useTheme();
+  // Android 15+ (targetSdk 35/36) desenha atrás da barra de navegação:
+  // somamos a altura dela para os botões do sistema não cobrirem as abas.
+  const insets = useSafeAreaInsets();
+  const bottom = Math.max(insets.bottom, 8);
   return (
     <Tabs
       screenOptions={{
@@ -22,7 +27,7 @@ export default function TabsLayout() {
         tabBarActiveTintColor: t.primary,
         tabBarInactiveTintColor: '#94A3B8',
         tabBarHideOnKeyboard: true,
-        tabBarStyle: { height: 62, paddingBottom: 8, paddingTop: 6 },
+        tabBarStyle: { height: 54 + bottom, paddingBottom: bottom, paddingTop: 6 },
         tabBarLabelStyle: { fontSize: 11, fontWeight: '600' },
       }}
     >

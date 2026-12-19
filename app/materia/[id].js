@@ -36,7 +36,7 @@ export default function MateriaScreen() {
 
   if (!subject) {
     return (
-      <Screen>
+      <Screen safeBottom>
         <Stack.Screen options={{ title: 'Matéria' }} />
         <Empty icon="alert-circle-outline" title="Matéria não encontrada" text="Ela pode ter sido removida.">
           <Button title="Voltar" onPress={() => router.back()} style={{ marginTop: 16 }} />
@@ -136,7 +136,7 @@ export default function MateriaScreen() {
   };
 
   return (
-    <Screen>
+    <Screen safeBottom>
       <Stack.Screen options={{ title: subject.name }} />
 
       {/* Ano */}
